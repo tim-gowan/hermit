@@ -2,8 +2,6 @@ module github.com/cashapp/hermit
 
 go 1.26.0
 
-toolchain go1.27.1
-
 require (
 	github.com/acarl005/stripansi v0.0.0-20180116102854-5a71ef0e047d
 	github.com/alecthomas/assert/v2 v2.11.0
@@ -22,7 +20,7 @@ require (
 	github.com/gobwas/glob v0.2.3
 	github.com/itchyny/gojq v0.12.19
 	github.com/kballard/go-shellquote v0.0.0-20180428030007-95032a82bc51
-	github.com/klauspost/compress v1.20.0
+	github.com/klauspost/compress v1.21.0
 	github.com/mattn/go-isatty v0.0.24
 	github.com/mitchellh/go-ps v1.0.0
 	github.com/otiai10/copy v1.14.1
